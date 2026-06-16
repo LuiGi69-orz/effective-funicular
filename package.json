@@ -1,0 +1,6 @@
+{
+  "type" : "module",
+  "dependencies": {
+    "wadokaunta": "^1.0.1"
+  }
+}
